@@ -1,0 +1,16 @@
+# Python 3.10+ (tested on Google Colab, 2026)
+numpy
+pandas
+scipy
+xarray
+netCDF4
+h5netcdf
+cftime
+dask
+pyproj
+gsw
+matplotlib
+cartopy
+requests
+copernicusmarine   # notebooks 01-02: Copernicus Marine Service downloads
+cdsapi             # notebooks 01-02: ERA5 from the Copernicus Climate Data Store

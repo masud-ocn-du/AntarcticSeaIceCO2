@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or analysis workflow, please cite the associated Global Biogeochemical Cycles manuscript and this code archive."
+type: software
+title: "Antarctic sea-ice loss and ocean CO2 uptake: the role of timing (Analysis Code)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+authors:
+  - family-names: "Khan"
+    given-names: "Md. Ashif Imam"
+    orcid: "https://orcid.org/0000-0002-1631-2741"
+    affiliation: "Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka-1216, Bangladesh"
+  - family-names: "Masud-Ul-Alam"
+    given-names: "Md"
+    orcid: "https://orcid.org/0000-0003-3036-8167"
+    email: "masudocndu@uga.edu"
+    affiliation: "Department of Marine Sciences, Skidaway Institute of Oceanography, University of Georgia, Savannah, GA 31411, USA; Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka-1216, Bangladesh"
+  - family-names: "Rahman"
+    given-names: "S. M. Mustafizur"
+    orcid: "https://orcid.org/0000-0001-9693-5529"
+    affiliation: "Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka-1216, Bangladesh"
+  - family-names: "Kabir"
+    given-names: "Md. Zuhaib"
+    affiliation: "Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka-1216, Bangladesh"
+  - family-names: "Barrett"
+    given-names: "Bradford S."
+    orcid: "https://orcid.org/0000-0002-5575-9052"
+    affiliation: "Air Force Office of Scientific Research (Retired), Raleigh, NC, USA"
+preferred-citation:
+  type: article
+  title: "Offsetting Seasonal Impacts of the Post-2016 Antarctic Sea-Ice Decline on Ocean Carbon Uptake"
+  journal: "Global Biogeochemical Cycles"
+  year: 2026
+  authors:
+    - family-names: "Khan"
+      given-names: "Md. Ashif Imam"
+    - family-names: "Masud-Ul-Alam"
+      given-names: "Md"
+    - family-names: "Rahman"
+      given-names: "S. M. Mustafizur"
+    - family-names: "Kabir"
+      given-names: "Md. Zuhaib"
+    - family-names: "Barrett"
+      given-names: "Bradford S."
